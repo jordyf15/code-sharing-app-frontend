@@ -1,46 +1,36 @@
-# Getting Started with Create React App
+# Code Sharing App Frontend
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This is the frontend of a simple code-sharing application called NoteCode. This application will allow users to store and share coding snippets.
 
-## Available Scripts
+Below are the requirements of the application from the challenge:
 
-In the project directory, you can run:
+- Create a Coding Sharing App - NoteCode following given design.
+- By default, users should see an HTML given snippet. See Code Guide for default HTML code.
+- When users select the Share button, a new ID should be generated, and users can access the saved code with the generated ID. See Code Guide for more details.
+- After code is saved and shared, Share button should be disabled until users make an edit .
+- Users can choose the language and theme they want to save and share.
+- The application should be responsive on all devices.
+- User authentication is not required
+- Deploy the solution and submit Repository URL and Demo URL.
 
-### `yarn start`
+## Live Demo
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+https://code-sharing-app-e9145.web.app/
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+Note:  
+In order to be able to deploy a live demo for this application for free. The backend application has been replaced by using firestore.
 
-### `yarn test`
+## Environment variables
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+There are environment variables that is required to be provided in the .env file:
 
-### `yarn build`
+- REACT_APP_API_URL: the api url of the backend application.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Installation and usage
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `yarn eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
-
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
-
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
+```
+git clone https://github.com/jordyf15/code-sharing-app-frontend.git
+cd code-sharing-app-frontend
+yarn install
+yarn start
+```
