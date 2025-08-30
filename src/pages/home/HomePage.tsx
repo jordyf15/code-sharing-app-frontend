@@ -324,7 +324,7 @@ const HomePage = () => {
               onMount={handleEditorDidMount}
               onChange={handleEditorChange}
               theme={theme === "Light" ? "light" : "vs-dark"}
-              language={language}
+              language={language.toLowerCase()}
             />
             <Stack
               direction={{ xs: "column", sm: "row" }}
